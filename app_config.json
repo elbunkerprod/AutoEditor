@@ -1,0 +1,56 @@
+{
+  "output_dir": "C:\\Users\\El Búnker\\Videos\\AutoEditor",
+  "capture_mode": "screen",
+  "window_title": "",
+  "camera": "",
+  "camera_size": "",
+  "mics": [
+    "Input 2 (2- SSL 2+ USB Audio Device)"
+  ],
+  "loopback": "Loopback 1 L/R (2- SSL 2+ USB Audio Device)",
+  "use_ducking": true,
+  "duck_threshold": 0.03,
+  "duck_ratio": 8,
+  "duck_attack": 15,
+  "duck_release": 350,
+  "follow_mouse": false,
+  "follow_zoom": 0.6,
+  "fps": 30,
+  "screen_width": 1920,
+  "camera_overlay_width": 480,
+  "segment_minutes": 20,
+  "quality_cq": 23,
+  "preview_fps": 15,
+  "preview_h": 400,
+  "preview_quality": "alta",
+  "record_stems": false,
+  "cam_zoom": 1.0,
+  "cam_x": 0.5,
+  "cam_y": 0.5,
+  "show_overlay": true,
+  "scene_h": [
+    {
+      "src": "screen",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 1.0
+    },
+    {
+      "src": "cam",
+      "x": 0.86,
+      "y": 0.85,
+      "w": 0.26
+    }
+  ],
+  "scene_v": [
+    {
+      "src": "backdrop"
+    },
+    {
+      "src": "cam",
+      "x": 0.5,
+      "y": 0.5022,
+      "w": 1.0
+    }
+  ]
+}

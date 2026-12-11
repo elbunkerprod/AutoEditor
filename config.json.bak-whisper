@@ -1,0 +1,20 @@
+{
+  "output_dir": "C:\\Users\\El Búnker\\Videos\\AutoEditor",
+  "camera": "",
+  "camera_size": "",
+  "audio": "",
+  "fps": 30,
+  "screen_width": 1920,
+  "camera_overlay_width": 480,
+  "segment_minutes": 20,
+  "quality_cq": 28,
+  "whisper_model": "small",
+  "whisper_device": "cuda",
+  "language": "es",
+  "ollama_model": "qwen2.5:7b",
+  "ollama_url": "http://localhost:11434",
+  "reel_min_s": 20,
+  "reel_max_s": 60,
+  "window_min": 10,
+  "min_speech_ratio": 0.2
+}
